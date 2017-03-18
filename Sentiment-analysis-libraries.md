@@ -1,3 +1,3 @@
 List of libraries we should investigate for use.
 
-* [Wibble](http://github.com/wibble)
+* [Google Cloud Natural Language](https://cloud.google.com/natural-language)
